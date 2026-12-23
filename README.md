@@ -423,6 +423,10 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[Local History MCP](https://github.com/xxczaki/local-history-mcp)** – MCP server for accessing VS Code/Cursor's Local History.
 - **[Tesseract MCP](https://github.com/SimoesCTT/tesseract-mcp)** - Authorized SQL injection candidate probing for AI agents.
 - **[UniC MCP](https://github.com/SimoesCTT/unic-mcp)** - Compile and run UniC programs (7 back ends) from AI agents.
+- **[Riemann MCP](https://github.com/SimoesCTT/riemann-mcp)** - Car/truck fleet health triage and time-series anomaly forecasting (Riemann-CTT Reservoir) for AI agents.
+- **[AERA Quantum MCP](https://github.com/SimoesCTT/aera-quantum-mcp)** - Quantum circuit statevector simulation (CTT Quantum Engine) for AI agents.
+- **[Vega Calc MCP](https://github.com/SimoesCTT/vega-calc-mcp)** - Vega keystroke scientific calculator, strict left-to-right evaluation, for AI agents.
+- **[Constantine MCP](https://github.com/SimoesCTT/constantine-mcp)** - Read-only Constantine robotics fleet status and fault lookup for AI agents.
 - **[🧲 Magg 🧲](https://github.com/sitbon/magg)** - A meta-MCP server that acts as a universal hub, allowing LLMs to autonomously discover, install, and orchestrate multiple MCP servers - essentially giving AI assistants the power to extend their own capabilities on-demand.
 - **[Make](https://github.com/integromat/make-mcp-server)** - Turn your Make scenarios into callable tools for AI assistants.
 - **[Maven](https://github.com/Bigsy/maven-mcp-server)** - Tools to query latest Maven dependency information
